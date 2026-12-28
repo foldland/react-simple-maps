@@ -1,10 +1,8 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
-    "https://renovate-presets.foldland.io/v3.26.0/languages/default.json",
-    "https://renovate-presets.foldland.io/v3.26.0/languages/nodejs.json",
-    "https://renovate-presets.foldland.io/v3.26.0/presets/library.json",
-    "https://renovate-presets.foldland.io/v3.26.0/presets/nodejs-pnpm.json",
-    "schedule:earlyMondays"
+    "https://renovate-presets.foldland.io/v4.1.1/languages/default.json",
+    "https://renovate-presets.foldland.io/v4.1.1/languages/nodejs.json",
+    "https://renovate-presets.foldland.io/v4.1.1/presets/library.json"
   ]
 }
