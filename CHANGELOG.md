@@ -3,14 +3,36 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 ---
+## [5.0.7](https://gitlab.fold.land/tools/react-simple-maps/compare/v5.0.6..v5.0.7) - 2026-12-28
+
+### 🔧 Chores
+
+- **(deps)** update all non-major dependencies - ([08941f0](https://gitlab.fold.land/tools/react-simple-maps/commit/08941f04d3931c8f734cd2378f8b82a690d29409)) - @renovate
+- **(deps)** lock file maintenance - ([1961b9d](https://gitlab.fold.land/tools/react-simple-maps/commit/1961b9d8afd37416850304b5016d7b51a1f3af2f)) - @renovate
+- **(deps)** update all non-major dependencies - ([d758243](https://gitlab.fold.land/tools/react-simple-maps/commit/d758243a9a075519d0e66d6ce5f89ea81c538a78)) - @renovate
+- **(deps)** lock file maintenance - ([0cbab31](https://gitlab.fold.land/tools/react-simple-maps/commit/0cbab314839d7d3124ab2cd27675f98e10c91e20)) - @renovate
+- **(deps)** update all non-major dependencies - ([705ca1d](https://gitlab.fold.land/tools/react-simple-maps/commit/705ca1d11b3ed6c6ed3faf9bcdb27ddfcaf6049b)) - @renovate
+- **(deps)** lock file maintenance - ([84d1dc3](https://gitlab.fold.land/tools/react-simple-maps/commit/84d1dc325c4a8ff16a944118806a071a08f37d1d)) - @renovate
+- **(deps)** update all non-major dependencies - ([9706534](https://gitlab.fold.land/tools/react-simple-maps/commit/970653417a9b956ff7b01775ba3587e77343ef01)) - @renovate
+- **(deps)** lock file maintenance - ([189fafe](https://gitlab.fold.land/tools/react-simple-maps/commit/189fafedd47d1d10c376667c982871386f6162f4)) - @renovate
+- **(deps)** update all non-major dependencies - ([5996804](https://gitlab.fold.land/tools/react-simple-maps/commit/5996804d3fd7ac1c2594ded22e68fc2879a0e71c)) - @renovate
+- **(deps)** lock file maintenance - ([5ffeeda](https://gitlab.fold.land/tools/react-simple-maps/commit/5ffeeda40d30670848bab692bfe754586665fbc2)) - @renovate
+- **(deps)** update all non-major dependencies - ([fbaade3](https://gitlab.fold.land/tools/react-simple-maps/commit/fbaade3e32d874df21762f93ed3bd19cd970d431)) - @renovate
+- **(deps)** lock file maintenance - ([ade6698](https://gitlab.fold.land/tools/react-simple-maps/commit/ade6698da10838c465bf081c02ec8696a7eb7110)) - @renovate
+- **(deps)** update pnpm to v12.31.0 - ([6d930d5](https://gitlab.fold.land/tools/react-simple-maps/commit/6d930d5645edb70b2be228856534036f20961352)) - @renovate
+
+#### Statistics
+- 13 commit(s) contributed to the release.
+- 35 day(s) passed between the first and last commit.
+- 13 commit(s) parsed as conventional.
+- 0 linked issue(s) detected in commits.
+- 41 day(s) passed between releases.
+---
 ## [5.0.6](https://gitlab.fold.land/tools/react-simple-maps/compare/v5.0.5..v5.0.6) - 2026-11-17
 
 ### 🐛 Bug Fixes & Optimizations
 
 - typescript export - ([3755de9](https://gitlab.fold.land/tools/react-simple-maps/commit/3755de9aa0fbc883a5c09aff10864b7e8ac41e74)) - @nikolas.rimikis
-
-
-
 
 #### Statistics
 - 1 commit(s) contributed to the release.
@@ -28,9 +50,6 @@ All notable changes to this project will be documented in this file. See [conven
 
 - update pnpm config - ([9f76065](https://gitlab.fold.land/tools/react-simple-maps/commit/9f760652c7ff7cb6050dd726b30e8b9c5c8d05d6)) - @nikolas.rimikis
 
-
-
-
 #### Statistics
 - 2 commit(s) contributed to the release.
 - 0 day(s) passed between the first and last commit.
@@ -44,9 +63,6 @@ All notable changes to this project will be documented in this file. See [conven
 
 - **(deps)** update all non-major dependencies - ([0d399a4](https://gitlab.fold.land/tools/react-simple-maps/commit/0d399a473de5e3b99b8dc02d262336cf33a36e62)) - @renovate
 - **(deps)** lock file maintenance - ([57e99fa](https://gitlab.fold.land/tools/react-simple-maps/commit/57e99faad25c3e528efc13eeb0a24b0c84fa58be)) - @renovate
-
-
-
 
 #### Statistics
 - 2 commit(s) contributed to the release.
@@ -62,9 +78,6 @@ All notable changes to this project will be documented in this file. See [conven
 - **(deps)** update all non-major dependencies - ([4866bad](https://gitlab.fold.land/tools/react-simple-maps/commit/4866bad65761cf1691fc02df3c55dbd4b871fecd)) - @renovate
 - **(deps)** lock file maintenance - ([1e0e7e9](https://gitlab.fold.land/tools/react-simple-maps/commit/1e0e7e99643330d0320480607503f34626a87c99)) - @renovate
 - **(deps)** lock file maintenance - ([3cd6dfe](https://gitlab.fold.land/tools/react-simple-maps/commit/3cd6dfe417b25891486837ec39af7a9c8665ecb6)) - @renovate
-
-
-
 
 #### Statistics
 - 3 commit(s) contributed to the release.
@@ -138,9 +151,6 @@ All notable changes to this project will be documented in this file. See [conven
 - **(deps)** lock file maintenance - ([b751773](https://gitlab.fold.land/tools/react-simple-maps/commit/b751773afde9ff965c4df8d18f6d75a46eb89a3f)) - @renovate
 - **(deps)** update node.js to v26 - ([21e1ffc](https://gitlab.fold.land/tools/react-simple-maps/commit/21e1ffc25ca881a7dc7771bd794187649b99ed15)) - @renovate
 
-
-
-
 #### Statistics
 - 57 commit(s) contributed to the release.
 - 157 day(s) passed between the first and last commit.
@@ -157,9 +167,6 @@ All notable changes to this project will be documented in this file. See [conven
 ### 🔧 Chores
 
 - clarify license - ([d73de25](https://gitlab.fold.land/tools/react-simple-maps/commit/d73de25008b08757baee7e3b6d5c1df63d583c71)) - @nikolas.rimikis
-
-
-
 
 #### Statistics
 - 2 commit(s) contributed to the release.
@@ -192,9 +199,6 @@ All notable changes to this project will be documented in this file. See [conven
 - **(deps)** lock file maintenance - ([c8d2b7b](https://gitlab.fold.land/tools/react-simple-maps/commit/c8d2b7b751dfbaa0dc0147da0d5a59d95f0e0f83)) - @renovate
 - **(deps)** update dependency vite to v8.0.14 - ([c0c2fd2](https://gitlab.fold.land/tools/react-simple-maps/commit/c0c2fd2439be13b1df811f79d759962dc6481b54)) - @renovate
 
-
-
-
 #### Statistics
 - 13 commit(s) contributed to the release.
 - 10 day(s) passed between the first and last commit.
@@ -207,9 +211,6 @@ All notable changes to this project will be documented in this file. See [conven
 ### 🐛 Bug Fixes & Optimizations
 
 - types export - ([f630baa](https://gitlab.fold.land/tools/react-simple-maps/commit/f630baa8cf41398cc321d65c84794e02983dcd3e)) - @nikolas.rimikis
-
-
-
 
 #### Statistics
 - 1 commit(s) contributed to the release.
@@ -250,9 +251,8 @@ All notable changes to this project will be documented in this file. See [conven
 
 #### New Contributors ❤️
 
-
-* @nikolas.rimikis made their first contribution 
-* @Renovate Bot made their first contribution 
+* @nikolas.rimikis made their first contribution
+* @Renovate Bot made their first contribution
 
 #### Statistics
 - 25 commit(s) contributed to the release.
@@ -279,9 +279,6 @@ All notable changes to this project will be documented in this file. See [conven
 - **(deps)** update dependency tools/shared-pipelines to v6 - ([c4076ec](https://gitlab.fold.land/tools/react-simple-maps/commit/c4076ec99f3ce9e1b7e840d1101b0e92a892f53d)) - @renovate
 - **(deps)** lock file maintenance - ([5637a60](https://gitlab.fold.land/tools/react-simple-maps/commit/5637a60c3f9ee4d756722eca167cfd1cb61195df)) - @renovate
 
-
-
-
 #### Statistics
 - 13 commit(s) contributed to the release.
 - 16 day(s) passed between the first and last commit.
@@ -298,9 +295,6 @@ All notable changes to this project will be documented in this file. See [conven
 - **(deps)** update dependency vite to v8.0.1 - ([ff8b475](https://gitlab.fold.land/tools/react-simple-maps/commit/ff8b47525ab4da9629c0dab85d2d7eddc4076ace)) - @renovate
 - **(deps)** update dependency @biomejs/biome to v2.4.8 - ([2619506](https://gitlab.fold.land/tools/react-simple-maps/commit/26195060ba474b7a4fa13a4cc6239f833f2d846e)) - @renovate
 - **(deps)** lock file maintenance - ([18eb6dc](https://gitlab.fold.land/tools/react-simple-maps/commit/18eb6dcb6644a4db6830d0bf88e2800927d6d1a4)) - @renovate
-
-
-
 
 #### Statistics
 - 5 commit(s) contributed to the release.
@@ -321,9 +315,8 @@ All notable changes to this project will be documented in this file. See [conven
 
 #### New Contributors ❤️
 
-
-* @Release Magician 🪄 made their first contribution 
-* @renovate made their first contribution 
+* @Release Magician 🪄 made their first contribution
+* @renovate made their first contribution
 
 #### Statistics
 - 5 commit(s) contributed to the release.
@@ -336,8 +329,7 @@ All notable changes to this project will be documented in this file. See [conven
 
 #### New Contributors ❤️
 
-
-* @Nikolas Rimikis made their first contribution 
+* @Nikolas Rimikis made their first contribution
 
 #### Statistics
 - 0 commit(s) contributed to the release.
